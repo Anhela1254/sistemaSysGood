@@ -1,0 +1,11 @@
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\bin\Debug\net8.0-windows\Sistema.Business.deps.json
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\bin\Debug\net8.0-windows\Sistema.Business.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\bin\Debug\net8.0-windows\Sistema.Business.pdb
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.AssemblyInfo.cs
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\refint\Sistema.Business.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\Sistema.Business.pdb
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Business\obj\Debug\net8.0-windows\ref\Sistema.Business.dll

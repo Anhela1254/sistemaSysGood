@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Resources\ConfiguracionView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\GenerarFacturacionView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\GestionDeudaView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\OperacionesCajaView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\ReportesView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\UbicacionServicioView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Resources\UsuariosConexionView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\ConfiguracionView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\GenerarFacturacionView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\GestionDeudaView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\OperacionesCajaView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\ReportesView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\UbicacionServicioView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Resources\UsuariosConexionView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

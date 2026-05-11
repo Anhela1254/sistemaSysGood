@@ -1,0 +1,11 @@
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\bin\Debug\net8.0-windows\Sistema.Entity.deps.json
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\bin\Debug\net8.0-windows\Sistema.Entity.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\bin\Debug\net8.0-windows\Sistema.Entity.pdb
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.AssemblyInfo.cs
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\refint\Sistema.Entity.dll
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\Sistema.Entity.pdb
+C:\Users\USER\Desktop\SistemaCompleto\Sistema.Entity\obj\Debug\net8.0-windows\ref\Sistema.Entity.dll
