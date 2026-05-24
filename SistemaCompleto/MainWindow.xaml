@@ -1,15 +1,60 @@
 ﻿<Window x:Class="SistemaCompleto.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Arkenna Dashboard" Height="780" Width="1250" 
-        WindowStartupLocation="CenterScreen" Background="{StaticResource MainBg}">
+        Title="Arkenna Dashboard" Height="780" Width="1280" 
+        WindowStartupLocation="CenterScreen" Background="#F3F4F6">
+
+    <Window.Resources>
+        <DropShadowEffect x:Key="SombraSidebar" BlurRadius="20" ShadowDepth="2" Color="#000000" Opacity="0.15"/>
+
+        <Style x:Key="SidebarMenuButtonStyle" TargetType="RadioButton">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#9CA3AF"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Grid Background="{TemplateBinding Background}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="4"/>
+                                <ColumnDefinition Width="60"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Border x:Name="ActiveIndicator" Background="#D4AF37" Width="4" HorizontalAlignment="Left" Visibility="Hidden" CornerRadius="0,4,4,0"/>
+
+                            <TextBlock Text="{TemplateBinding Tag}" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" Foreground="{TemplateBinding Foreground}"/>
+
+                            <ContentPresenter Grid.Column="2" VerticalAlignment="Center"/>
+                        </Grid>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#214036"/>
+                                <Setter Property="Foreground" Value="#FFFFFF"/>
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter Property="Background" Value="#24453A"/>
+                                <Setter Property="Foreground" Value="#D4AF37"/>
+                                <Setter TargetName="ActiveIndicator" Property="Visibility" Value="Visible"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="280"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
 
-        <Border Background="{StaticResource SidebarBg}" CornerRadius="25" Margin="15" Effect="{StaticResource SoftShadow}">
+        <Border Grid.Column="0" Background="#16302B" CornerRadius="20" Margin="16" Effect="{StaticResource SombraSidebar}">
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
@@ -17,72 +62,49 @@
                     <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
 
-                <StackPanel Margin="0,40,0,30">
+                <StackPanel Grid.Row="0" Margin="0,40,0,30">
                     <Grid HorizontalAlignment="Center">
-                        <Ellipse Width="90" Height="90" Stroke="{StaticResource AccentGold}" StrokeThickness="2.5"/>
+                        <Ellipse Width="94" Height="94" Stroke="#D4AF37" StrokeThickness="2.5"/>
                         <Ellipse Width="82" Height="82">
                             <Ellipse.Fill>
-                                <ImageBrush ImageSource="https://i.pravatar.cc/150?u=amawet"/>
+                                <ImageBrush ImageSource="https://i.pravatar.cc/150?u=amawet" Stretch="UniformToFill"/>
                             </Ellipse.Fill>
                         </Ellipse>
                     </Grid>
-                    <TextBlock Text="AMAWET SULLA" Foreground="White" FontSize="16" HorizontalAlignment="Center" Margin="0,15,0,0"/>
-                    <TextBlock Text="Derecho Corporativo" Foreground="#8A9B9B" FontSize="11" HorizontalAlignment="Center"/>
+                    <TextBlock Text="AMAWET SULLA" Foreground="White" FontWeight="Bold" FontSize="16" HorizontalAlignment="Center" Margin="0,15,0,2"/>
+
+                    <TextBlock Text="DERECHO CORPORATIVO" Foreground="#8A9B9B" FontSize="11" FontWeight="SemiBold" HorizontalAlignment="Center"/>
                 </StackPanel>
 
-                <StackPanel Grid.Row="1" Margin="10,0">
-                    <RadioButton Content="DASHBOARD" Style="{StaticResource MenuButtonStyle}" IsChecked="True" Tag="Usuarios" Click="Menu_Click"/>
-                    <RadioButton Content="CAJA" Style="{StaticResource MenuButtonStyle}" Tag="Caja" Click="Menu_Click"/>
-                    <RadioButton Content="FACTURACIÓN" Style="{StaticResource MenuButtonStyle}" Tag="Facturacion" Click="Menu_Click"/>
-                    <RadioButton Content="CONFIGURACIÓN" Style="{StaticResource MenuButtonStyle}" Tag="Config" Click="Menu_Click"/>
+                <StackPanel Grid.Row="1" Margin="0,10,0,0">
+                    <RadioButton Content="REGISTRO DE USUARIOS" Tag="👥" Style="{StaticResource SidebarMenuButtonStyle}" IsChecked="True" Click="Menu_Click"/>
+                    <RadioButton Content="OPERACIONES DE CAJA" Tag="💵" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
+                    <RadioButton Content="GESTIÓN DE DEUDA" Tag="⚖️" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
+                    <RadioButton Content="GENERAR FACTURACIÓN" Tag="📄" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
+                    <RadioButton Content="UBICACIÓN DEL SERVICIO" Tag="📍" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
+                    <RadioButton Content="REPORTES" Tag="📊" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
+                    <RadioButton Content="CONFIGURACIÓN" Tag="⚙️" Style="{StaticResource SidebarMenuButtonStyle}" Click="Menu_Click"/>
                 </StackPanel>
+
+                <Button Grid.Row="2" Background="Transparent" BorderThickness="0" Cursor="Hand" Margin="0,0,0,30" HorizontalAlignment="Left" Padding="25,0,0,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="↪️" Foreground="#9CA3AF" FontSize="18" Margin="0,0,15,0" VerticalAlignment="Center"/>
+                        <TextBlock Text="SALIR DEL SISTEMA" Foreground="#9CA3AF" FontSize="11" FontWeight="Bold" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <Button.Style>
+                        <Style TargetType="Button">
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Opacity" Value="0.7"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Button.Style>
+                </Button>
             </Grid>
         </Border>
 
-        <Grid Grid.Column="1" Margin="15,20,30,20">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="*"/>
-            </Grid.RowDefinitions>
+        <ContentControl x:Name="MainContentArea" Grid.Column="1" Margin="0,16,16,16"/>
 
-            <Border Background="{StaticResource CardWhite}" CornerRadius="18" Padding="15,10" Effect="{StaticResource SoftShadow}">
-                <Grid>
-                    <TextBlock x:Name="TxtModuloActivo" Visibility="Collapsed"/>
-
-                    <UniformGrid Columns="4">
-                        <Button Content="REGISTRO DE USUARIOS" Background="{StaticResource SidebarBg}" Foreground="White" BorderThickness="0" Margin="5" Padding="0,10">
-                            <Button.Resources>
-                                <Style TargetType="Border">
-                                    <Setter Property="CornerRadius" Value="8"/>
-                                </Style>
-                            </Button.Resources>
-                        </Button>
-                        <Button Content="DATOS DE CONEXIÓN" Background="#F2F2F2" Foreground="#333" BorderThickness="0" Margin="5" Padding="0,10">
-                            <Button.Resources>
-                                <Style TargetType="Border">
-                                    <Setter Property="CornerRadius" Value="8"/>
-                                </Style>
-                            </Button.Resources>
-                        </Button>
-                        <Button Content="PADRÓN DE CONEXIONES" Background="#F2F2F2" Foreground="#333" BorderThickness="0" Margin="5" Padding="0,10">
-                            <Button.Resources>
-                                <Style TargetType="Border">
-                                    <Setter Property="CornerRadius" Value="8"/>
-                                </Style>
-                            </Button.Resources>
-                        </Button>
-                        <Button Content="REPORTE DE USUARIO" Background="#F2F2F2" Foreground="#333" BorderThickness="0" Margin="5" Padding="0,10">
-                            <Button.Resources>
-                                <Style TargetType="Border">
-                                    <Setter Property="CornerRadius" Value="8"/>
-                                </Style>
-                            </Button.Resources>
-                        </Button>
-                    </UniformGrid>
-                </Grid>
-            </Border>
-
-            <ContentControl x:Name="MainContentArea" Grid.Row="1" Margin="0,20,0,0"/>
-        </Grid>
     </Grid>
 </Window>

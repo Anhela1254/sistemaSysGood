@@ -3,22 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\usuariosconexionview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\resources\\usuariosconexionview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\usuariosconexionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\resources\\usuariosconexionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -27,8 +11,24 @@
       "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\usuariosconexionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\resources\\usuariosconexionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\usuariosconexionview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\resources\\usuariosconexionview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\configuracionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\resources\\configuracionview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|solutionrelative:sistemacompleto\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FFE2BB21-4728-490A-B765-B41DADA59967}|SistemaCompleto\\SistemaCompleto.csproj|c:\\users\\user\\desktop\\sistemacompleto\\sistemacompleto\\resources\\reportesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -74,12 +74,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
@@ -115,31 +111,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UsuariosConexionView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
-              "RelativeDocumentMoniker": "SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs*",
-              "RelativeToolTip": "SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs*",
-              "ViewState": "AgIAAOEAAAAAAAAAAAAkwO0AAAABAAAAAAAAAA==",
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SistemaCompleto\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SistemaCompleto\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T06:20:25.028Z",
+              "WhenOpened": "2026-03-03T05:37:59.126Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "SistemaCompleto\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml",
-              "RelativeToolTip": "SistemaCompleto\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-03T05:38:01.723Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\App.xaml",
               "RelativeDocumentMoniker": "SistemaCompleto\\App.xaml",
@@ -147,19 +135,6 @@
               "RelativeToolTip": "SistemaCompleto\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-03T05:43:40.362Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "SistemaCompleto\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml.cs",
-              "RelativeToolTip": "SistemaCompleto\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T05:37:59.126Z",
               "EditorCaption": ""
             },
             {
@@ -175,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "SistemaCompleto\\AssemblyInfo.cs",
@@ -184,6 +159,43 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-03T06:19:37.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SistemaCompleto\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\MainWindow.xaml",
+              "RelativeToolTip": "SistemaCompleto\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T05:38:01.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuariosConexionView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
+              "RelativeDocumentMoniker": "SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
+              "RelativeToolTip": "SistemaCompleto\\Resources\\UsuariosConexionView.xaml.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAAO0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T06:20:25.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConfiguracionView.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\ConfiguracionView.xaml",
+              "RelativeDocumentMoniker": "SistemaCompleto\\Resources\\ConfiguracionView.xaml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\ConfiguracionView.xaml",
+              "RelativeToolTip": "SistemaCompleto\\Resources\\ConfiguracionView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T05:56:01.693Z",
               "EditorCaption": ""
             },
             {
@@ -207,17 +219,6 @@
               "RelativeToolTip": "SistemaCompleto\\Resources\\ReportesView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-03T05:55:47.194Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ConfiguracionView.xaml",
-              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\ConfiguracionView.xaml",
-              "RelativeDocumentMoniker": "SistemaCompleto\\Resources\\ConfiguracionView.xaml",
-              "ToolTip": "C:\\Users\\USER\\Desktop\\SistemaCompleto\\SistemaCompleto\\Resources\\ConfiguracionView.xaml",
-              "RelativeToolTip": "SistemaCompleto\\Resources\\ConfiguracionView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-03T05:56:01.693Z"
             },
             {
               "$type": "Document",
